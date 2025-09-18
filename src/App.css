@@ -1,0 +1,16 @@
+h1 {
+  color: blue;
+  text-align: center;
+}
+
+button {
+  margin: 5px;
+  padding: 8px;
+  background-color: #eee;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ddd;
+}
